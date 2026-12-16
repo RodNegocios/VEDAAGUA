@@ -6,7 +6,7 @@ Site estático em português para atendimento em Cuiabá e região. HTML, CSS e 
 
 A raiz publicada deve conter `index.html`, `styles.css`, `script.js`, `.htaccess` e a pasta `assets/` completa. Use a branch `main` e a pasta pública do domínio, normalmente `public_html`. O envio automático depende da integração configurada no painel da hospedagem. Confira se o domínio serve o arquivo da raiz e se as imagens e fontes carregam após a publicação.
 
-Não inclua a pasta `.git`. Os PNG originais e o documento `informações` na raiz do repositório são referências de produção. Não são necessários para renderizar a página. Se todo o repositório for copiado para a raiz pública, esses originais também ficarão acessíveis.
+Não inclua a pasta `.git`. Os originais de referência antes armazenados na raiz permanecem recuperáveis pelo histórico do Git. Os recursos necessários à página são locais, incluindo as fotografias e fontes.
 
 ## Abertura animada
 
@@ -19,11 +19,11 @@ O mosaico adapta a referência DriftWall do React Bits fornecida no projeto para
 
 ## Imagens e fontes
 
-O logotipo em `assets/veda-agua.webp` vem do PNG da marca. Em `assets/images/`, os seis arquivos com o prefixo `obra-` são recortes do material enviado pela Veda Água. As outras 18 imagens são ilustrações geradas com IA para representar aplicações, ambientes e acabamentos. Não devem ser apresentadas como obras executadas pela empresa.
+O catálogo contém 24 fotografias reais distintas, sendo quatro registros do acervo da Veda Água e 20 fotografias de referência do Pexels e Wikimedia Commons. Nenhuma imagem gerada por IA é utilizada. Consulte [CREDITOS.md](CREDITOS.md) e [creditos.html](creditos.html) para autoria, licença e origem de cada fotografia.
 
-Entre as referências visuais consultadas estão a [aplicação de manta em cobertura](https://www.pexels.com/photo/worker-installing-waterproofing-membrane-on-roof-39238313/) e o [pátio residencial com piscina](https://www.pexels.com/photo/modern-brazilian-patio-with-pool-and-seating-29334485/). A página usa somente arquivos locais. As fontes DM Sans e Manrope estão em WOFF2 com as respectivas licenças em `assets/fonts/`.
+As versões do mosaico em `assets/images/fotos/` têm 760 × 520 px. O celular recebe versões de 480 × 330 px na subpasta `mobile/`; os cartões e a galeria carregam versões maiores em `hd/` sob demanda. Os recortes foram feitos a partir dos originais disponíveis, com edição convencional, sem inventar detalhes. As fontes DM Sans e Manrope estão em WOFF2, com as respectivas licenças em `assets/fonts/`.
 
-Os contatos via WhatsApp seguem o documento institucional `informações`. Não há formulário nem armazenamento de dados no site.
+Os contatos via WhatsApp seguem as informações institucionais fornecidas pela empresa. Não há formulário nem armazenamento de dados no site.
 
 ## Verificação local
 

@@ -470,6 +470,12 @@ html{scroll-padding-top:72px}
 .hero::after{background:linear-gradient(180deg,#f0f7fc,#fff 85%);animation:waterline 16s ease-in-out infinite alternate-reverse}
 @keyframes waterline{from{transform:translateX(-3%) scaleY(.82)}to{transform:translateX(3%) scaleY(1.12)}}
 .hero .drift-toggle{z-index:3;bottom:clamp(65px,9vw,125px)}
-.intro{background:linear-gradient(180deg,#fff,#fff 75%)}
+.intro{background:#fff}
 @media(max-width:720px){.hero{padding-bottom:42px}.hero .drift-toggle{bottom:52px}.hero::before,.hero::after{height:40px}}
 @media(prefers-reduced-motion:reduce){.hero::before,.hero::after{animation:none}}
+
+/* Fotografias reais: versões menores para a área animada mobile. */
+@media (max-width:720px) {
+  .drift-tile { background-image:var(--mobile-photo,var(--photo)) }
+}
+.photo-credits-link { color:#dcefff; text-decoration:underline; text-underline-offset:3px }
